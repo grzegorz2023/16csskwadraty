@@ -1,0 +1,17 @@
+ #szary {
+    background-color: #808080;
+    width: 400px;
+    height: 900px;
+}
+h1 {
+    margin-left: 20px;
+    color: white;
+    
+}
+.orange {
+    margin-left: 25px;
+    width: 180px;
+    height: 180px;
+    background-color: #fea500;
+    margin-bottom: 10px;
+}
